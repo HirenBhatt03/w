@@ -1,0 +1,8 @@
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Content-Type = "text/html"
+[[headers]]
+  for = "/bookmycycle/*.html"
+  [headers.values]
+    Content-Type = "text/html"
